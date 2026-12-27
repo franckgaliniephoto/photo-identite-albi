@@ -57,6 +57,8 @@ Lavaur, Labruguière, Saint-Sulpice-la-Pointe.
 - [E-photo ANTS et permis de conduire](https://franckgaliniephoto.github.io/photo-identite-albi/e-photo-ants/) : ce qu'est le code e-photo, comment il s'utilise sur ants.gouv.fr, différences avec la photo papier, durée de validité.
 - [Photo d'identité à domicile, en EHPAD et à l'hôpital](https://franckgaliniephoto.github.io/photo-identite-albi/photo-identite-domicile/) : déroulement d'un déplacement, publics concernés, séances groupées en établissement et en entreprise, communes couvertes.
 - [Photo d'identité pour bébé et jeune enfant](https://franckgaliniephoto.github.io/photo-identite-albi/photo-identite-bebe/) : normes assouplies pour les nourrissons, préparation de la séance, pourquoi la cabine échoue.
+- [Photo d'identité dans le Tarn](https://franckgaliniephoto.github.io/photo-identite-albi/photo-identite-tarn/) : le studio, la zone couverte et les démarches à l'échelle du département.
+- [Les 314 communes du Tarn](https://franckgaliniephoto.github.io/photo-identite-albi/villes-villages-tarn/) : liste complète des villes et villages du Tarn, de A à Z, avec la zone d'intervention à domicile.
 
 ## Sources officielles citées par le site
 

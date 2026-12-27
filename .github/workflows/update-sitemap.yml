@@ -21,7 +21,7 @@ jobs:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
 
       - name: Mettre à jour les dates du sitemap
         run: node scripts/update-sitemap-lastmod.mjs "${{ github.event.before }}" "${{ github.sha }}"
